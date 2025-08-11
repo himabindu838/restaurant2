@@ -1,0 +1,240 @@
+.services-page {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  /* Hero Section Styles */
+  .hero-section {
+    text-align: center;
+    padding: 40px 0;
+  }
+  
+  .hero-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #222;
+  }
+  
+  .divider-icon {
+    width: 188px;
+    height: 31px;
+    margin: 15px auto;
+    display: block;
+  }
+  
+  .hero-section p {
+    font-size: 1.2rem;
+    color: #555;
+  }
+  
+  /* Services Section */
+  .services-section {
+    margin: 40px 0;
+  }
+  
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .service-card {
+    flex: 1 1 300px;
+    max-width: 400px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .image-carousel {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+  }
+  
+  .image-carousel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .service-card h4 {
+    font-size: 1.5rem;
+    margin: 20px 15px 10px;
+    color: #e74c3c;
+  }
+  
+  .service-card p {
+    margin: 0 15px 15px;
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  
+  .features {
+    margin: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .features span {
+    background: #f5f5f5;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    color: #555;
+  }
+  
+  .button-group {
+    display: flex;
+    padding: 0 15px 20px;
+    gap: 10px;
+  }
+  
+  .enquire-button, .view-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  
+  .enquire-button {
+    background-color: #e74c3c;
+    color: white;
+  }
+  
+  .enquire-button:hover {
+    background-color: #c0392b;
+  }
+  
+  .view-button {
+    background-color: #f8f8f8;
+    color: #333;
+    border: 1px solid #ddd;
+  }
+  
+  .view-button:hover {
+    background-color: #e0e0e0;
+  }
+  
+  /* Catering Section */
+  .catering-section {
+    margin: 60px 0;
+    text-align: center;
+    background: #f9f9f9;
+    padding: 40px 20px;
+    border-radius: 8px;
+  }
+  
+  .section-header h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #222;
+  }
+  
+  .section-header p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-top: 15px;
+  }
+  
+  .service-details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0;
+    text-align: left;
+  }
+  
+  .service-type {
+    flex: 1 1 300px;
+    max-width: 350px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  
+  .service-type h3 {
+    color: #e74c3c;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+  }
+  
+  .service-type p {
+    color: #666;
+    line-height: 1.6;
+  }
+  
+  .contact-button-container {
+    margin: 30px 0 0;
+  }
+  
+  .contact-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 25px;
+    background-color: #e74c3c;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .contact-button:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+  }
+  
+  .arrow-icon {
+    width: 12px;
+    height: 12px;
+    margin-left: 8px;
+    fill: currentColor;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .service-card {
+      width: 100%;
+      max-width: 100%;
+    }
+    
+    .hero-section h1 {
+      font-size: 2rem;
+    }
+    
+    .section-header h2 {
+      font-size: 1.8rem;
+    }
+    
+    .service-details {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .service-type {
+      width: 100%;
+    }
+  }
